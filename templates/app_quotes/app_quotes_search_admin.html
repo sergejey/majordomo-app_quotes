@@ -70,15 +70,15 @@
 <!-- / paging -->
 [#else RESULT#]
 <p>
-<div class="alert alert-danger">No records found.</div>
+<div class="alert alert-danger"><#LANG_NO_RECORDS_FOUND#></div>
 </p>
 [#endif RESULT#]
 <!-- / results -->
 </td></tr></table>
 
 <p>
-Usage:
+<#LANG_APP_QUOTES_USAGE#>
 <br>
-<b>&#091#module name="app_quotes"#&#093</b> (random quote)
-<br><b>&#091#module name="app_quotes" order="1"#&#093</b> (ordered)
+<b>&#091#module name="app_quotes"#&#093</b> <#LANG_APP_QUOTES_USAGE_RANDOM#>
+<br><b>&#091#module name="app_quotes" order="1"#&#093</b> <#LANG_APP_QUOTES_USAGE_ORDERED#>
 </p>
